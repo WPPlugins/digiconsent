@@ -4,7 +4,7 @@ Tags: cookie consent, gdpr, ccpa, cookie banner, privacy
 Requires at least: 5.8
 Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 1.0.6
+Stable tag: 1.0.7
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -348,10 +348,17 @@ Yes, DigiConsent is fully translation-ready and works with WPML, Polylang, and o
 
 == Changelog ==
 
+= 1.0.7 =
+* Fixed: Consent action not properly stored in logs.
+* Added: Pagination styles for consent logs.
+
 = 1.0.0 =
 * Initial release
 
 == Upgrade Notice ==
+
+= 1.0.7 =
+* Fixed: Consent action not properly stored in logs.
 
 = 1.0.6 =
 * Fixed: Review issues.

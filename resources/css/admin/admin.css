@@ -1083,6 +1083,47 @@
     }
 }
 
+.digiconsent-pagination {
+    align-items: center;
+    display: flex;
+    gap: 8px;
+    justify-content: flex-end;
+    padding: 1.5rem;
+
+    a,
+    span {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 36px;
+        height: 36px;
+        padding: 0 12px;
+        border-radius: 8px;
+        font-size: 14px;
+        font-weight: 500;
+        text-decoration: none;
+        transition: all 0.2s ease;
+    }
+
+    a {
+        background: #fff;
+        color: #64748b;
+        border: 1px solid #e2e8f0;
+
+        &:hover {
+            background: #f0fdf4;
+            border-color: #3ca47d;
+            color: #3ca47d;
+        }
+    }
+
+    span.current {
+        background: #3ca47d;
+        color: #fff;
+        border: 1px solid #3ca47d;
+    }
+}
+
 /* ==========================================================================
    Analytics
    ========================================================================== */
